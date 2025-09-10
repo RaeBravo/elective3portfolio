@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",                 // use Chrome for debugging
+            "request": "launch",              // start a new browser instance
+            "name": "Launch Chrome against localhost",
+            "url": "http://localhost:8080",   // open this URL automatically
+            "webRoot": "${workspaceFolder}"   // map source files to your project folder
+        }
+    ]
+}

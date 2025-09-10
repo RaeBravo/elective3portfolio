@@ -1,0 +1,298 @@
+:root {
+    --bg: #fff;
+    --text: #111827;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --radius: 12px;
+    --max-width: 900px;
+    --gap: 1.5rem;
+    --focus: 3px;
+    font-size: 16px;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--accent);
+    color: white;
+    padding: .5rem;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Header */
+.site-header {
+    border-bottom: 1px solid #e5e7eb;
+    padding: .75rem 0;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-title {
+    font-size: 1.2rem;
+}
+
+.site-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    color: var(--accent);
+}
+
+/* About section */
+#about {
+    margin-top: 2rem;
+}
+
+#about h2 {
+    margin-bottom: 1rem;
+}
+
+.about-grid {
+    display: grid;
+    gap: var(--gap);
+    align-items: center;
+    grid-template-columns: 140px 1fr;
+}
+
+.about-grid img {
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+/* Projects */
+#projects {
+    margin-top: 3rem;
+}
+
+#projects h2 {
+    margin-bottom: 1rem;
+}
+
+.projects-grid {
+    display: grid;
+    gap: var(--gap);
+}
+
+.project-card {
+    background: #f9fafb;
+    border-radius: var(--radius);
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .05);
+}
+
+.project-card h3 {
+    margin-bottom: .5rem;
+}
+
+.project-card p {
+    margin-bottom: .75rem;
+    color: var(--muted);
+}
+
+.project-card a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.project-card a:hover,
+.project-card a:focus {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (min-width: 700px) {
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid #e5e7eb;
+    margin-top: 3rem;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--accent);
+}
+
+/* === Rainbow Glow Keyframes === */
+@keyframes rainbow-glow {
+    0% {
+        box-shadow: 0 0 10px 2px red;
+        color: red;
+    }
+
+    16% {
+        box-shadow: 0 0 10px 2px orange;
+        color: orange;
+    }
+
+    33% {
+        box-shadow: 0 0 10px 2px yellow;
+        color: yellow;
+    }
+
+    50% {
+        box-shadow: 0 0 10px 2px lime;
+        color: lime;
+    }
+
+    66% {
+        box-shadow: 0 0 10px 2px blue;
+        color: blue;
+    }
+
+    83% {
+        box-shadow: 0 0 10px 2px indigo;
+        color: indigo;
+    }
+
+    100% {
+        box-shadow: 0 0 10px 2px violet;
+        color: violet;
+    }
+}
+
+/* Profile image with glowing rainbow */
+.about-grid img {
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    animation: rainbow-glow 4s infinite alternate;
+}
+
+/* Project cards rainbow glow */
+.project-card {
+    background: #f9fafb;
+    border-radius: var(--radius);
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .05);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    animation: rainbow-glow 2s infinite;
+    transform: translateY(-5px);
+}
+
+/* Header site-title rainbow glow */
+.site-title {
+    font-size: 1.5rem;
+    animation: rainbow-glow 5s infinite alternate;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+}
+
+/* === Rainbow Glow Keyframes === */
+@keyframes rainbow-glow {
+    0% {
+        box-shadow: 0 0 10px 2px red;
+        color: red;
+    }
+
+    16% {
+        box-shadow: 0 0 10px 2px orange;
+        color: orange;
+    }
+
+    33% {
+        box-shadow: 0 0 10px 2px yellow;
+        color: yellow;
+    }
+
+    50% {
+        box-shadow: 0 0 10px 2px lime;
+        color: lime;
+    }
+
+    66% {
+        box-shadow: 0 0 10px 2px blue;
+        color: blue;
+    }
+
+    83% {
+        box-shadow: 0 0 10px 2px indigo;
+        color: indigo;
+    }
+
+    100% {
+        box-shadow: 0 0 10px 2px violet;
+        color: violet;
+    }
+}
+
+/* Profile image with glowing rainbow */
+.about-grid img {
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    animation: rainbow-glow 4s infinite alternate;
+}
+
+/* Project cards rainbow glow */
+.project-card {
+    background: #f9fafb;
+    border-radius: var(--radius);
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .05);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    animation: rainbow-glow 2s infinite;
+    transform: translateY(-5px);
+}
+
+/* Header site-title rainbow glow */
+.site-title {
+    font-size: 1.5rem;
+    animation: rainbow-glow 5s infinite alternate;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+}
